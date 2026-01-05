@@ -1,0 +1,117 @@
+# ============================
+# .NET / C# Standard
+# ============================
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.vs/
+
+# ============================
+# Rider / JetBrains
+# ============================
+.idea/
+*.iml
+.idea_modules/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/caches/
+.idea/libraries/
+.idea/runConfigurations/
+
+# ============================
+# MAUI / Xamarin
+# ============================
+
+# iOS
+*.app
+*.ipa
+*.appiconset/
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+*.plist
+*.storyboard
+*.xcassets
+*.mobileprovision
+*.entitlements
+*.pbxproj
+*.der
+*.p12
+*.keystore
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+/bin/Debug/android/
+/bin/Release/android/
+/obj/Debug/android/
+/obj/Release/android/
+
+# Mac Catalyst / macOS
+*.app
+*.dSYM
+*.xcconfig
+
+# ============================
+# ASP.NET Core
+# ============================
+# Publish output
+publish/
+wwwroot/lib/
+*.log
+*.vsix
+*.nupkg
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+*.symbols.nupkg
+
+# ============================
+# Rider / Visual Studio caches
+# ============================
+.vscode/
+.vs/
+
+# ============================
+# OS-specific files
+# ============================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ============================
+# Node / npm (optional)
+# ============================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ============================
+# Optional / Secrets
+# ============================
+.env
+appsettings.Development.json
+
+# ============================
+# Keep your Shared Project!
+# ============================
+# Do NOT ignore ArkhamHorror.Shared
+# It contains DTOs, enums, and shared logic.
